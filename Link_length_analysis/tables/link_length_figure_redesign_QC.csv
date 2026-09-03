@@ -1,0 +1,6 @@
+tau,map_extent,map_color_min,map_color_max,panel_labels,main_figure,figure_pdf_exists,figure_png_exists,heavy_calculations_rerun
+3,"[-180, 180, -90, 90]",shared_from_cached_plotter,shared_from_cached_plotter,abcdef,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau03_supplementary/Figure_link_length_tau03_SI.pdf,True,True,False
+5,"[-180, 180, -90, 90]",shared_from_cached_plotter,shared_from_cached_plotter,abcdef,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau05_supplementary/Figure_link_length_tau05_SI.pdf,True,True,False
+8,"[-180, 180, -90, 90]",shared_from_cached_plotter,shared_from_cached_plotter,abcdef,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau08_supplementary/Figure_link_length_tau08_SI.pdf,True,True,False
+10,"[-180, 180, -90, 90]",shared_from_cached_plotter,shared_from_cached_plotter,abcdef,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau10_main/Figure_link_length_tau10_MAIN.pdf,True,True,False
+15,"[-180, 180, -90, 90]",shared_from_cached_plotter,shared_from_cached_plotter,abcdef,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau15_supplementary/Figure_link_length_tau15_SI.pdf,True,True,False

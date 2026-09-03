@@ -1,0 +1,16 @@
+label,path,exists
+notebook,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/01_link_length_analysis.ipynb,True
+README,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/README.md,True
+report,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/report.md,True
+main figure,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau10_main/Figure_link_length_tau10_MAIN.pdf,True
+main figure PNG,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau10_main/Figure_link_length_tau10_MAIN.png,True
+SI figure tau03,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau03_supplementary/Figure_link_length_tau03_SI.pdf,True
+SI figure tau03 PNG,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau03_supplementary/Figure_link_length_tau03_SI.png,True
+SI figure tau05,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau05_supplementary/Figure_link_length_tau05_SI.pdf,True
+SI figure tau05 PNG,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau05_supplementary/Figure_link_length_tau05_SI.png,True
+SI figure tau08,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau08_supplementary/Figure_link_length_tau08_SI.pdf,True
+SI figure tau08 PNG,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau08_supplementary/Figure_link_length_tau08_SI.png,True
+SI figure tau15,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau15_supplementary/Figure_link_length_tau15_SI.pdf,True
+SI figure tau15 PNG,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/figures/tau15_supplementary/Figure_link_length_tau15_SI.png,True
+figure redesign QC,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/tables/link_length_figure_redesign_QC.csv,True
+original scientific QC,/home/mircore/Desktop/era5_daily_1p5/NPJ/Link_length_analysis/tables/link_length_analysis_QC.csv,True

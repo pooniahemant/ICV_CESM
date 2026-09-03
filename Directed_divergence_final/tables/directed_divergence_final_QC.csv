@@ -1,0 +1,22 @@
+check,pass
+reference notebook untouched/read-only,True
+100/100 CESM members,True
+"tau 3,5,8,10,15",True
+main tau = 3,True
+distance threshold 2500 km,True
+q orientation metadata found,True
+orientation unit test PASS,True
+LAND/OCEAN domain caches exist,True
+D_raw saved,True
+D_norm saved,True
+zero-degree nodes handled as NaN,True
+sign agreement saved,True
+leave-one-out saved,True
+EOF diagnostics saved,True
+ERA5 processed,True
+ERA5 only supplementary,True
+all tau sensitivity figures generated,True
+all ERA5 SI figures generated,True
+methodology.md completed,True
+report.md completed,True
+caption generated,True

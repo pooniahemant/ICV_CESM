@@ -1,0 +1,27 @@
+label,path,exists
+notebook,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/01_degree_analysis.ipynb,True
+README,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/README.md,True
+CESM degree CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/degree_values_CESM2_all_tau.csv,True
+ERA5 degree CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/degree_values_ERA5_all_tau.csv,True
+node summary CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/degree_summary_by_node_all_tau.csv,True
+member summary CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/degree_summary_by_member_all_tau.csv,True
+pairwise correlations CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/pairwise_spatial_correlations_all_tau.csv,True
+pairwise summary CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/tables/pairwise_pattern_correlation_summary.csv,True
+CESM-ERA5 spatial comparison,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/tables/CESM2_ERA5_degree_centrality_comparison.csv,True
+CESM PDF CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/degree_pdf_CESM2_all_tau.csv,True
+ERA5 PDF CSV,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/data/degree_pdf_ERA5_all_tau.csv,True
+statistics by tau,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/tables/degree_statistics_by_tau.csv,True
+figure captions,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/tables/figure_captions.txt,True
+main figure tau10 PNG,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau10_main/Figure_degree_tau10_MAIN.png,True
+main figure tau10 PDF,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau10_main/Figure_degree_tau10_MAIN.pdf,True
+SI figure tau03 PNG,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau03_supplementary/Figure_degree_tau03_SI.png,True
+SI figure tau03 PDF,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau03_supplementary/Figure_degree_tau03_SI.pdf,True
+SI figure tau05 PNG,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau05_supplementary/Figure_degree_tau05_SI.png,True
+SI figure tau05 PDF,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau05_supplementary/Figure_degree_tau05_SI.pdf,True
+SI figure tau08 PNG,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau08_supplementary/Figure_degree_tau08_SI.png,True
+SI figure tau08 PDF,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau08_supplementary/Figure_degree_tau08_SI.pdf,True
+SI figure tau15 PNG,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau15_supplementary/Figure_degree_tau15_SI.png,True
+SI figure tau15 PDF,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/tau15_supplementary/Figure_degree_tau15_SI.pdf,True
+all-tau diagnostic PNG,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/all_tau/all_tau_degree_diagnostic_summary.png,True
+all-tau diagnostic PDF,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/figures/all_tau/all_tau_degree_diagnostic_summary.pdf,True
+QC table,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Degree_analysis/tables/degree_analysis_QC.csv,True

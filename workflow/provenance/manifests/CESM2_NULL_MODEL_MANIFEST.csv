@@ -1,0 +1,11 @@
+network_type,tau,null_path,n_unique_event_count_pairs,n_surrogates,significance_quantile
+undirected_Q,3,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/undirected_Q/tau03/shared_Q_null_tau03_500surrogates.npz,10731,500,0.995
+directed_q,3,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/directed_q/tau03/shared_q_null_tau03_500surrogates.npz,10731,500,0.995
+undirected_Q,5,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/undirected_Q/tau05/shared_Q_null_tau05_500surrogates.npz,10731,500,0.995
+directed_q,5,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/directed_q/tau05/shared_q_null_tau05_500surrogates.npz,10731,500,0.995
+undirected_Q,8,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/undirected_Q/tau08/shared_Q_null_tau08_500surrogates.npz,10731,500,0.995
+directed_q,8,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/directed_q/tau08/shared_q_null_tau08_500surrogates.npz,10731,500,0.995
+undirected_Q,10,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/undirected_Q/tau10/shared_Q_null_tau10_500surrogates.npz,10731,500,0.995
+directed_q,10,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/directed_q/tau10/shared_q_null_tau10_500surrogates.npz,10731,500,0.995
+undirected_Q,15,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/undirected_Q/tau15/shared_Q_null_tau15_500surrogates.npz,10731,500,0.995
+directed_q,15,/mnt/nas/home_aman/era5_daily_1p5/CESM_ES_FINAL_NETWORKS_500SURR/null_models/directed_q/tau15/shared_q_null_tau15_500surrogates.npz,10731,500,0.995

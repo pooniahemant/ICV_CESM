@@ -1,0 +1,19 @@
+check,status,detail
+CESM members = 100,PASS,found=100
+"taus = 3,5,8,10,15",PASS,
+"short thresholds = 2500,5000,6000,7500",PASS,
+long threshold = 10000 km,PASS,
+no infinite node CR,PASS,
+zero denominator -> NaN,PASS,
+N_short/N_long non-negative,PASS,
+common node ordering unique,PASS,
+AR6 assignments valid,PASS,regions=59
+selected callout regions programmatic,PASS,
+global histogram has 100 CESM values,PASS,n=100
+ERA5 calculated using identical thresholds,PASS,
+no adjacency reloading after CR cache,PASS,after-cache loads=0
+all 20 publication tau x short-threshold figures generated,PASS,figure records existing=20
+publication main combination exists,PASS,
+node summary saved,PASS,
+AR6 summary saved,PASS,
+ERA5 comparison saved,PASS,

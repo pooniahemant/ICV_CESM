@@ -1,0 +1,20 @@
+{
+  "reference_notebook_modified": "NO",
+  "cesm_members": 100,
+  "main_tau": 3,
+  "directed_link_distance": "<2500 km",
+  "divergence_metric": "normalized",
+  "land_median_leave_one_out_r": 0.5110257251054537,
+  "land_median_projection_alpha": 0.972690235953332,
+  "land_A_ge_0p80_fraction": 0.17261518494484102,
+  "ocean_median_leave_one_out_r": 0.6329813989273543,
+  "ocean_median_projection_alpha": 0.9878242678990032,
+  "ocean_A_ge_0p80_fraction": 0.2975224263135412,
+  "ERA5_tau3_land_pearson": 0.26343310553586796,
+  "ERA5_tau3_ocean_pearson": 0.5495063911466038,
+  "main_figure": "/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau03_main/Figure4_Directed_Divergence_tau03.png",
+  "era5_tau3_si": "/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau03.png",
+  "methodology": "/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/methodology.md",
+  "report": "/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/report.md",
+  "paper_readiness": "PASS WITH CAUTION"
+}

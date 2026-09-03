@@ -1,0 +1,35 @@
+label,path,exists
+notebook,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/01_CR_ratio_analysis.ipynb,True
+README,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/README.md,True
+report,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/report.md,True
+main figure,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/tau10_main/Figure_CR_tau10_short5000_MAIN.pdf,True
+main figure PNG,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/tau10_main/Figure_CR_tau10_short5000_MAIN.png,True
+main CR cache,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/cache/CR_arrays_all_tau_all_thresholds.npz,True
+node CR CSV,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/data/CR_node_member_all_tau_all_thresholds.csv,True
+node CR parquet,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/cache/CR_node_member_all_tau_all_thresholds.parquet,True
+ERA5 node CR,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/data/CR_ERA5_all_tau_all_thresholds.csv,True
+AR6 member statistics,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/data/CR_AR6_region_member_all_tau_all_thresholds.csv,True
+AR6 summary,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/data/CR_AR6_region_summary_all_tau_all_thresholds.csv,True
+ERA5 comparison,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/tables/CR_CESM2_ERA5_AR6_comparison.csv,True
+variability ranking,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/tables/CR_AR6_variability_ranking.csv,True
+QC,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/tables/CR_analysis_QC.csv,True
+figure tau03 short2500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short2500/Figure_CR_tau03_short2500.pdf,True
+figure tau05 short2500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short2500/Figure_CR_tau05_short2500.pdf,True
+figure tau08 short2500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short2500/Figure_CR_tau08_short2500.pdf,True
+figure tau10 short2500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short2500/Figure_CR_tau10_short2500.pdf,True
+figure tau15 short2500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short2500/Figure_CR_tau15_short2500.pdf,True
+figure tau03 short5000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short5000/Figure_CR_tau03_short5000.pdf,True
+figure tau05 short5000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short5000/Figure_CR_tau05_short5000.pdf,True
+figure tau08 short5000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short5000/Figure_CR_tau08_short5000.pdf,True
+figure tau10 short5000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short5000/Figure_CR_tau10_short5000.pdf,True
+figure tau15 short5000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short5000/Figure_CR_tau15_short5000.pdf,True
+figure tau03 short6000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short6000/Figure_CR_tau03_short6000.pdf,True
+figure tau05 short6000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short6000/Figure_CR_tau05_short6000.pdf,True
+figure tau08 short6000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short6000/Figure_CR_tau08_short6000.pdf,True
+figure tau10 short6000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short6000/Figure_CR_tau10_short6000.pdf,True
+figure tau15 short6000,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short6000/Figure_CR_tau15_short6000.pdf,True
+figure tau03 short7500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short7500/Figure_CR_tau03_short7500.pdf,True
+figure tau05 short7500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short7500/Figure_CR_tau05_short7500.pdf,True
+figure tau08 short7500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short7500/Figure_CR_tau08_short7500.pdf,True
+figure tau10 short7500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short7500/Figure_CR_tau10_short7500.pdf,True
+figure tau15 short7500,/home/mircore/Desktop/era5_daily_1p5/NPJ/CR_ratio_analysis/figures/sensitivity_short7500/Figure_CR_tau15_short7500.pdf,True

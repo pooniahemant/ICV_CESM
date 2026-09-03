@@ -1,0 +1,25 @@
+kind,tau,path,exists
+CESM figure,3,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau03_main/Figure4_Directed_Divergence_tau03.png,True
+CESM figure,3,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau03_main/Figure4_Directed_Divergence_tau03.pdf,True
+CESM figure,5,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau05_supplementary/FigureS_Directed_Divergence_tau05.png,True
+CESM figure,5,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau05_supplementary/FigureS_Directed_Divergence_tau05.pdf,True
+CESM figure,8,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau08_supplementary/FigureS_Directed_Divergence_tau08.png,True
+CESM figure,8,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau08_supplementary/FigureS_Directed_Divergence_tau08.pdf,True
+CESM figure,10,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau10_supplementary/FigureS_Directed_Divergence_tau10.png,True
+CESM figure,10,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau10_supplementary/FigureS_Directed_Divergence_tau10.pdf,True
+CESM figure,15,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau15_supplementary/FigureS_Directed_Divergence_tau15.png,True
+CESM figure,15,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/tau15_supplementary/FigureS_Directed_Divergence_tau15.pdf,True
+ERA5 SI figure,3,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau03.png,True
+ERA5 SI figure,3,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau03.pdf,True
+ERA5 SI figure,5,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau05.png,True
+ERA5 SI figure,5,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau05.pdf,True
+ERA5 SI figure,8,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau08.png,True
+ERA5 SI figure,8,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau08.pdf,True
+ERA5 SI figure,10,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau10.png,True
+ERA5 SI figure,10,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau10.pdf,True
+ERA5 SI figure,15,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau15.png,True
+ERA5 SI figure,15,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/figures/ERA5_supplementary/FigureS_ERA5_Directed_Divergence_tau15.pdf,True
+methodology.md,all,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/methodology.md,True
+report.md,all,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/report.md,True
+README.md,all,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/README.md,True
+Figure4_caption.txt,all,/home/mircore/Desktop/era5_daily_1p5/ICV_1_Sep/Directed_divergence_final/tables/Figure4_caption.txt,True
