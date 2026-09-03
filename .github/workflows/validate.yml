@@ -1,0 +1,18 @@
+name: Validate reproducibility repository
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  structural-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate files, notebooks, manifests, and node ordering
+        run: python workflow/validate_repository.py
+

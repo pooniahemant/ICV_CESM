@@ -1,0 +1,40 @@
+check,status,detail
+CESM members = 100,PASS,found=100
+tau03 CESM members = 100,PASS,
+tau03 ERA5 rows present,PASS,
+tau03 latitude profile member count = 100,PASS,min=100
+tau03 longitude profile member count = 100,PASS,min=100
+tau03 CESM PDF integrals approx 1,PASS,range=1.0000-1.0000
+tau03 ERA5 PDF integral approx 1,PASS,1.0000
+tau05 CESM members = 100,PASS,
+tau05 ERA5 rows present,PASS,
+tau05 latitude profile member count = 100,PASS,min=100
+tau05 longitude profile member count = 100,PASS,min=100
+tau05 CESM PDF integrals approx 1,PASS,range=1.0000-1.0000
+tau05 ERA5 PDF integral approx 1,PASS,1.0000
+tau08 CESM members = 100,PASS,
+tau08 ERA5 rows present,PASS,
+tau08 latitude profile member count = 100,PASS,min=100
+tau08 longitude profile member count = 100,PASS,min=100
+tau08 CESM PDF integrals approx 1,PASS,range=1.0000-1.0000
+tau08 ERA5 PDF integral approx 1,PASS,1.0000
+tau10 CESM members = 100,PASS,
+tau10 ERA5 rows present,PASS,
+tau10 latitude profile member count = 100,PASS,min=100
+tau10 longitude profile member count = 100,PASS,min=100
+tau10 CESM PDF integrals approx 1,PASS,range=1.0000-1.0000
+tau10 ERA5 PDF integral approx 1,PASS,1.0000
+tau15 CESM members = 100,PASS,
+tau15 ERA5 rows present,PASS,
+tau15 latitude profile member count = 100,PASS,min=100
+tau15 longitude profile member count = 100,PASS,min=100
+tau15 CESM PDF integrals approx 1,PASS,range=1.0000-1.0000
+tau15 ERA5 PDF integral approx 1,PASS,1.0000
+Common node ordering unique,PASS,
+Latitude range valid,PASS,
+All mean link lengths non-negative,PASS,
+All mean link lengths <= half Earth circumference,PASS,
+Zero-degree nodes have NaN mean link length,PASS,
+ERA5 and CESM compatible node coordinates,PASS,
+P05 <= mean <= P95 in node summaries where finite,PASS,
+No adjacency reloading after cache extraction,PASS,after-cache loads=0

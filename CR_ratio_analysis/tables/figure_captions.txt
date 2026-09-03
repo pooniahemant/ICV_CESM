@@ -1,0 +1,5 @@
+Figure X | Regional variability in the balance between long- and short-range extreme-rainfall synchronization links. The central map shows the median connectivity ratio (CR) across 100 CESM2-LENS initial-condition members for tau_max = 10 days, where CR is defined as the number of links longer than 10,000 km divided by the number shorter than 5,000 km. Histograms show the member-to-member distributions of regional CR over selected IPCC AR6 reference regions spanning high, intermediate, and low ensemble variability. Solid red and dashed red lines denote the CESM2-LENS median and 5th-95th percentile interval, respectively; black lines denote ERA5 estimates. Hatched regions indicate low-count CR estimates according to the predefined reliability criterion.
+
+Supplementary tau figures. Same as Figure X, but for tau_max = 3, 5, 8, and 15 days.
+
+Threshold sensitivity figures. Same as Figure X, but defining short-range links as distances below the indicated threshold.

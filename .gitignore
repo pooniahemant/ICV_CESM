@@ -1,0 +1,38 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Environments and editor state
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Raw climate data and array stores
+/raw_data/
+data/
+**/raw_data/
+*.nc
+*.nc4
+*.zarr/
+
+# Large scientific intermediates
+**/*Qij*qij*.npz
+**/*Cij*Cji*.npz
+**/*A_undirected*.npz
+**/*A_directed*.npz
+**/*adjacency*.npz
+**/*null*cache*.npz
+**/*null*lookup*.npz
+**/null_models/
+**/adjacency/
+
+# Rebuildable binary caches and known large figure tables
+cache/
+**/data/CR_node_member_all_tau_all_thresholds.csv
+**/data/node_mean_link_length_CESM2_all_tau.csv
+**/data/degree_values_CESM2_all_tau.csv
+**/data/CESM_directed_divergence_all_members_all_tau.csv

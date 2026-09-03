@@ -1,0 +1,24 @@
+check,status,detail
+Exactly 100 CESM members,PASS,found=100
+tau03 has 100 CESM members,PASS,
+tau03 has 4950 pairwise correlations,PASS,
+tau05 has 100 CESM members,PASS,
+tau05 has 4950 pairwise correlations,PASS,
+tau08 has 100 CESM members,PASS,
+tau08 has 4950 pairwise correlations,PASS,
+tau10 has 100 CESM members,PASS,
+tau10 has 4950 pairwise correlations,PASS,
+tau15 has 100 CESM members,PASS,
+tau15 has 4950 pairwise correlations,PASS,
+Common node IDs unique,PASS,
+"Latitudes within [-90,90]",PASS,
+Longitudes valid,PASS,
+Corrected degree numerator non-negative,PASS,
+Area-corrected degree centrality non-negative,PASS,
+Area-corrected degree centrality bounded by 1,PASS,
+No infinite CV values,PASS,
+ERA5 node grid matches comparison grid,PASS,
+No adjacency matrices reopened after cache stage,PASS,after-cache loads=0
+Expected adjacency loads during cache stage or loaded cache,PASS,loads=0
+CESM-ERA5 spatial comparison saved,PASS,
+Pairwise summary saved,PASS,
